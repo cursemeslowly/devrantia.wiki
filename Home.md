@@ -1,6 +1,6 @@
 Welcome to the devrantia wiki!
 
-> This whole thing is originated at [devRant Collab](https://devrant.com/collabs/1063123/rpg-for-developers-devlife). First I thought of going with devlife but decided to steal "devrantia" from our [discord server](https://discord.gg/g2hef4). (Don't kill me guys)
+> This whole thing is originated at [devRant Collab](https://devrant.com/collabs/1063123/rpg-for-developers-devlife). First I thought of going with devlife but decided to steal "devrantia" from our discord server. (Don't kill me guys)
 
 In one sentence, **devrantia is a RPG for developers**.
 
